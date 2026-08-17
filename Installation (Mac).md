@@ -142,8 +142,10 @@ Mac is blocking the app because it's from an unidentified developer.
 **Fix — run this in Terminal:**
 
 ```bash
-xattr -cr ~/Desktop/XBVault/XBVault
+xattr -cr ~/Desktop/XBVault
 ```
+
+> **Important:** Run `xattr -cr` on the **folder**, not just the binary. This removes quarantine from all files including `libAvaloniaNative.dylib`.
 
 Then try launching again. If it still doesn't work, also try:
 
@@ -152,6 +154,39 @@ sudo spctl --master-disable
 ```
 
 This temporarily lowers Mac security. **After XBVault is working**, re-enable it:
+
+```bash
+sudo spctl --master-enable
+```
+
+---
+
+## "Unable to load shared library 'libAvaloniaNative'" or "code signature not valid for use in process"
+
+This is the same Gatekeeper issue. macOS blocks the Avalonia native library because it was downloaded from the internet and has a quarantine attribute.
+
+**Fix — run this in Terminal:**
+
+```bash
+xattr -cr ~/Desktop/XBVault
+```
+
+This removes the quarantine flag from all files in the folder. You only need to do this once.
+
+**Alternative — use the included helper script:**
+
+```bash
+cd ~/Desktop/XBVault
+./xbv-fix-macos.sh
+```
+
+If it still doesn't work, try the full security bypass:
+
+```bash
+sudo spctl --master-disable
+```
+
+Launch XBVault, then re-enable security:
 
 ```bash
 sudo spctl --master-enable
