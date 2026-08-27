@@ -31,7 +31,7 @@ All data stays **on your PC**. Nothing is sent to any server.
 | Settings (connection, preferences) | `%APPDATA%/XBVault/settings.json` |
 | Logs | `%APPDATA%/XBVault/logs/` |
 | Package cache | `%LOCALAPPDATA%/XBVault/cache/` |
-| Catalog cache | `%LOCALAPPDATA%/XBVault/cache/catalog-v1.json` |
+| Catalog cache | `%LOCALAPPDATA%/XBVault/cache/catalog-api.json` |
 
 ### Linux / macOS
 

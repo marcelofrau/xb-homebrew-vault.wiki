@@ -23,8 +23,8 @@
    **https://github.com/marcelofrau/xb-homebrew-vault/releases/latest**
 3. Scroll down to the **Assets** section
 4. Find and click the file that matches your Mac:
-   - If you have **Apple M1/M2/M3/M4** chip → download `XBVault-v1.4.0-osx-arm64.zip`
-   - If you have an **Intel** Mac (older, pre-2020) → download `XBVault-v1.4.0-osx-x64.zip`
+   - If you have **Apple M1/M2/M3/M4** chip → download `XBVault-v2.0.4-osx-arm64.zip`
+   - If you have an **Intel** Mac (older, pre-2020) → download `XBVault-v2.0.4-osx-x64.zip`
 5. The file will download to your **Downloads** folder
 
 > **How to check which Mac you have:**
@@ -37,9 +37,9 @@
 
 1. Open **Finder**
 2. Go to **Downloads** (left sidebar)
-3. Find the file `XBVault-v1.4.0-osx-arm64.zip` (or the x64 one)
+3. Find the file `XBVault-v2.0.4-osx-arm64.zip` (or the x64 one)
 4. **Double-click** it — it will unzip automatically
-5. Open the new folder that appeared (`XBVault-v1.4.0-osx-arm64`)
+5. Open the new folder that appeared (`XBVault-v2.0.4-osx-arm64`)
 6. Select **all files inside** — press `⌘ + A`
 7. **Copy them** — press `⌘ + C`
 8. Go back to the `XBVault` folder you created in Step 1
